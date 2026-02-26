@@ -1,0 +1,49 @@
+{
+  "crops": {
+    "rice": {
+      "season": "Kharif (June-November)",
+      "water_requirement": "high",
+      "temperature_range": "20-35°C",
+      "price_range": "₹2000-3000/quintal",
+      "demand": "high",
+      "common_pests": ["stem borer", "leaf folder", "brown plant hopper"],
+      "common_diseases": ["blast", "bacterial blight", "sheath blight"]
+    },
+    "wheat": {
+      "season": "Rabi (October-March)",
+      "water_requirement": "moderate",
+      "temperature_range": "10-25°C",
+      "price_range": "₹1800-2500/quintal",
+      "demand": "high",
+      "common_pests": ["aphids", "termites"],
+      "common_diseases": ["rust", "smut", "blight"]
+    },
+    "cotton": {
+      "season": "Kharif (April-October)",
+      "water_requirement": "moderate",
+      "temperature_range": "21-30°C",
+      "price_range": "₹5000-7000/quintal",
+      "demand": "moderate",
+      "common_pests": ["bollworm", "whitefly", "aphids"],
+      "common_diseases": ["wilt", "blight", "leaf curl"]
+    },
+    "sugarcane": {
+      "season": "Year-round",
+      "water_requirement": "very high",
+      "temperature_range": "20-35°C",
+      "price_range": "₹2800-3500/ton",
+      "demand": "high",
+      "common_pests": ["shoot borer", "white grub"],
+      "common_diseases": ["red rot", "smut", "wilt"]
+    },
+    "tomato": {
+      "season": "Rabi & Summer",
+      "water_requirement": "moderate",
+      "temperature_range": "15-30°C",
+      "price_range": "₹800-2000/quintal",
+      "demand": "high",
+      "common_pests": ["fruit borer", "whitefly", "aphids"],
+      "common_diseases": ["early blight", "late blight", "leaf curl"]
+    }
+  }
+}
